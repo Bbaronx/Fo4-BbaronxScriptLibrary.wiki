@@ -1,0 +1,1 @@
+Bbaronx Script Library, a bunch of scripts and a master file to (hopefully) make your life easier. You might be wondering why it's not "Bbaronx's Script Library" That'd be because I forgot to add ('s). Not sure if the file paths would like that anyway. Ahh well.
