@@ -2,6 +2,4 @@ Bbaronx Script Library, a bunch of scripts and a master file to (hopefully) make
 
 Note that this whole wiki and mod is a perpetual work in progress, but <b>especially</b> the wiki part.
 
-<h1>Important Stuff:</h1>
-[Master File Info](https://github.com/Bbaronx/Fo4-BbaronxScriptLibrary/wiki/Master-File-Info)
-[Script List](https://github.com/Bbaronx/Fo4-BbaronxScriptLibrary/wiki/Scripts)
+Was going to link stuff here to make it nicer to navigate, but inserting links doesn't seem to work. Just use the side bar.
