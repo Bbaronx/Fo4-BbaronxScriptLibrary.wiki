@@ -1,5 +1,3 @@
 Bbaronx Script Library, a bunch of scripts and a master file to (hopefully) make your life easier. You might be wondering why it's not "Bbaronx's Script Library" That'd be because I forgot to add ('s). Not sure if the file paths would like that anyway. Ahh well.
 
 Note that this whole wiki and mod is a perpetual work in progress, but <b>especially</b> the wiki part.
-
-Was going to link stuff here to make it nicer to navigate, but inserting links doesn't seem to work. Just use the side bar.
